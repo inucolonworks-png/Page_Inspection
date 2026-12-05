@@ -1,0 +1,13 @@
+{
+  "name": "page-inspector-ext",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc && node -e \"const fs=require('node:fs');for(const file of fs.readdirSync('public'))fs.copyFileSync('public/'+file,'dist/'+file)\"",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.280",
+    "typescript": "^5.7.0"
+  }
+}
